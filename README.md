@@ -1,2 +1,11 @@
-# mobiweb-android
-MobiWeb: lightweight web-search add-on APK for MobiInfer on Android
+# MobiWeb — MobiInfer 極簡聯網小外掛
+
+超輕量原生 Android 聯網小插件（無第三方肥重依賴、不改動 MobiInfer 本體、跨版本永久相容）。
+
+## 功能特色
+1. **一鍵即問即答（主模式）**：打開 MobiWeb 輸入問題按送出 → 自動花 1 秒上網抓精簡前 3 筆摘要 → 直連本機 MobiInfer Local API（預設 `http://127.0.0.1:8765/v1`）即時逐字顯示答案。
+2. **系統文字選單「聯網補強」（副模式）**：在原本的 MobiInfer 輸入框打完問題 → 全選 → 點系統選單「聯網補強」→ 1 秒原地替換為帶最新網路資料的提問並備份到剪貼簿，直接按送出即可。
+3. **雙引擎搜尋**：預設免申請 API Key 開箱即用（DuckDuckGo + Wikipedia 備援）；設定頁也支援填入免費 Tavily API Key（每月 1,000 次免信用卡）獲得更高穩定度。
+
+## 下載安裝
+請至本倉庫的 **Releases** 頁面下載最新版 `MobiWeb-v1.0.0.apk` 直接安裝於 Android 手機。
